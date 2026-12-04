@@ -1,59 +1,37 @@
-# CatalogoApi
+# Catálogo que consume una API RESTful
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Este proyecto es un catálogo interactivo desarrollado en Angular que consume la API pública de Rick and Morty.
 
-## Development server
+## API Utilizada
+* **API:** [Rick and Morty API](https://rickandmortyapi.com/)
+* **Endpoints:**
+  * `GET /api/character?page={n}` - Obtiene la lista paginada de personajes.
+  * `GET /api/character/{id}` - Obtiene un personaje por ID.
 
-To start a local development server, run:
+## Campos Mostrados
+* Imagen (`image`)
+* Nombre (`name`)
+* Especie (`species`)
+* Estado (`status`)
 
-```bash
-ng serve
-```
+## Cómo ejecutar el proyecto
+1. Instalar dependencias:
+   \`\`\`bash
+   npm install
+   \`\`\`
+2. Ejecutar el servidor de desarrollo:
+   \`\`\`bash
+   ng serve
+   \`\`\`
+3. Abrir en el navegador `http://localhost:4200`
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Extras implementados
+* Paginación (Anterior / Siguiente).
+* Buscador por nombre.
 
-## Code scaffolding
+## Capturas de Pantalla
+### Lista de personajes
+![Lista](capturas/lista.png)
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Estado de error
+![Error](capturas/error.png)
