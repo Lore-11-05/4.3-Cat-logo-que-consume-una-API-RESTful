@@ -35,3 +35,6 @@ Este proyecto es un catálogo interactivo desarrollado en Angular que consume la
 
 ### Estado de error
 ![Error](capturas/error.png)
+
+---
+*Proyecto desarrollado para la materia de Desarrollo de Software Frontend III.*
